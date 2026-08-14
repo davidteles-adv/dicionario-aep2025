@@ -1,0 +1,12 @@
+/* Mapa da Pena — variáveis de marca.
+   Cada cor tem UM significado. Não use fora dele. */
+:root{
+  --mdp-noite:   #0D1B2A;  /* base institucional: fundo de capa, avatar, destaques   */
+  --mdp-papel:   #EFE9DC;  /* fundo de texto longo, glossário, slides explicativos   */
+  --mdp-ambar:   #E9A13B;  /* a marca: marco, requisito, prazo, atenção              */
+  --mdp-avanco:  #3E9E70;  /* a peça anda: progressão, remição, indulto, livramento  */
+  --mdp-recuo:   #C4553F;  /* a peça volta: falta grave, regressão, perda de dias    */
+  --mdp-rota:    #6E9CC4;  /* o caminho e a lei: trilha, setas, citação de artigo    */
+}
+/* Contraste obrigatório: texto sobre âmbar é sempre noite, nunca branco.
+   Texto sobre noite é papel. Verde e terracota só como faixa, selo ou ícone. */

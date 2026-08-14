@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="Mapa da Pena">
+  <title>Mapa da Pena — peça-marcador, versão noite</title>
+  <ellipse cx="50" cy="90" rx="19" ry="4.4" fill="#0D1B2A" opacity=".28"/>
+  <path d="M50 86 C44 72 29 58 29 36 a21 21 0 1 1 42 0 c0 22 -15 36 -21 50 Z" fill="#0D1B2A"/>
+  <g stroke="#EFE9DC" stroke-width="7" stroke-linecap="round">
+    <line x1="43" y1="29" x2="57" y2="43"/><line x1="57" y1="29" x2="43" y2="43"/>
+  </g>
+</svg>
